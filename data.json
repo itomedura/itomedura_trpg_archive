@@ -10662,7 +10662,7 @@
         "2027-01-14T21:00"
       ],
       "title": "四季送り",
-      "status": "完走",
+      "status": "進行中",
       "role": "プレイヤー（PL）",
       "charName": "佐川　いさな",
       "partners_kp": [
@@ -11088,33 +11088,36 @@
       ]
     },
     {
-      "id": 1772717517762,
+      "id": 1772717484506,
       "dates": [],
-      "title": "井藤チアキと云う女",
+      "title": "クオリフィル世界における独ガ論",
       "status": "調整中",
       "role": "プレイヤー（PL）",
       "charName": "",
       "partners_kp": [
         {
-          "name": "ねぎ"
+          "name": "Stella"
         }
       ],
       "partners_pl": [
         {
           "name": "いとめん"
+        },
+        {
+          "name": "ナス大臣"
         }
       ]
     },
     {
-      "id": 1772717424651,
+      "id": 1772717441103,
       "dates": [],
-      "title": "Reverse city 2",
+      "title": "笑う人間師",
       "status": "調整中",
       "role": "プレイヤー（PL）",
       "charName": "",
       "partners_kp": [
         {
-          "name": "ナス大臣"
+          "name": "てる"
         }
       ],
       "partners_pl": [
@@ -11142,15 +11145,15 @@
       ]
     },
     {
-      "id": 1772717441103,
+      "id": 1772717424651,
       "dates": [],
-      "title": "笑う人間師",
+      "title": "Reverse city 2",
       "status": "調整中",
       "role": "プレイヤー（PL）",
       "charName": "",
       "partners_kp": [
         {
-          "name": "てる"
+          "name": "ナス大臣"
         }
       ],
       "partners_pl": [
@@ -11160,23 +11163,20 @@
       ]
     },
     {
-      "id": 1772717484506,
+      "id": 1772717517762,
       "dates": [],
-      "title": "クオリフィル世界における独ガ論",
+      "title": "井藤チアキと云う女",
       "status": "調整中",
       "role": "プレイヤー（PL）",
       "charName": "",
       "partners_kp": [
         {
-          "name": "Stella"
+          "name": "ねぎ"
         }
       ],
       "partners_pl": [
         {
           "name": "いとめん"
-        },
-        {
-          "name": "ナス大臣"
         }
       ]
     }
