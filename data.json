@@ -11049,33 +11049,70 @@
       "partners_pl": []
     },
     {
-      "id": 1772717517762,
-      "dates": [],
-      "title": "井藤チアキと云う女",
-      "status": "調整中",
+      "id": 1787047269042,
+      "dates": [
+        "2027-02-10T21:00",
+        "2027-02-11T13:00",
+        "2027-02-14T13:00",
+        "2027-02-19T21:00",
+        "2027-02-22T21:00",
+        "2027-02-23T13:00"
+      ],
+      "title": "拝啓、贖イ郵便局の皆様へ",
+      "status": "待機中",
       "role": "プレイヤー（PL）",
       "charName": "",
       "partners_kp": [
         {
-          "name": "ねぎ"
+          "name": "ちいた"
         }
       ],
       "partners_pl": [
         {
           "name": "いとめん"
+        },
+        {
+          "name": "あきづ"
+        },
+        {
+          "name": "てる"
+        },
+        {
+          "name": "ひなた"
         }
       ]
     },
     {
-      "id": 1772717424651,
+      "id": 1772717484506,
       "dates": [],
-      "title": "Reverse city 2",
+      "title": "クオリフィル世界における独ガ論",
       "status": "調整中",
       "role": "プレイヤー（PL）",
       "charName": "",
       "partners_kp": [
         {
+          "name": "Stella"
+        }
+      ],
+      "partners_pl": [
+        {
+          "name": "いとめん"
+        },
+        {
           "name": "ナス大臣"
+        }
+      ]
+    },
+    {
+      "id": 1772717441103,
+      "dates": [],
+      "title": "笑う人間師",
+      "status": "調整中",
+      "role": "プレイヤー（PL）",
+      "charName": "",
+      "partners_kp": [
+        {
+          "name": "てる"
         }
       ],
       "partners_pl": [
@@ -11103,68 +11140,38 @@
       ]
     },
     {
-      "id": 1772717441103,
+      "id": 1772717424651,
       "dates": [],
-      "title": "笑う人間師",
+      "title": "Reverse city 2",
       "status": "調整中",
       "role": "プレイヤー（PL）",
       "charName": "",
       "partners_kp": [
-        {
-          "name": "てる"
-        }
-      ],
-      "partners_pl": [
-        {
-          "name": "いとめん"
-        }
-      ]
-    },
-    {
-      "id": 1772717484506,
-      "dates": [],
-      "title": "クオリフィル世界における独ガ論",
-      "status": "調整中",
-      "role": "プレイヤー（PL）",
-      "charName": "",
-      "partners_kp": [
-        {
-          "name": "Stella"
-        }
-      ],
-      "partners_pl": [
-        {
-          "name": "いとめん"
-        },
         {
           "name": "ナス大臣"
         }
+      ],
+      "partners_pl": [
+        {
+          "name": "いとめん"
+        }
       ]
     },
     {
-      "id": 1787047269042,
+      "id": 1772717517762,
       "dates": [],
-      "title": "拝啓、贖イ郵便局の皆様へ",
+      "title": "井藤チアキと云う女",
       "status": "調整中",
       "role": "プレイヤー（PL）",
       "charName": "",
       "partners_kp": [
         {
-          "name": "ちいた"
+          "name": "ねぎ"
         }
       ],
       "partners_pl": [
         {
           "name": "いとめん"
-        },
-        {
-          "name": "あきづ"
-        },
-        {
-          "name": "てる"
-        },
-        {
-          "name": "ひなた"
         }
       ]
     }
