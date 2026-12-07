@@ -11175,6 +11175,43 @@
       "partners_pl": []
     },
     {
+      "id": 1796663765608,
+      "dates": [
+        "2027-01-15T21:00",
+        "2027-01-16T21:00",
+        "2027-01-17T21:00"
+      ],
+      "title": "ロトカ・ヴォルテラの愛堕墜ち",
+      "status": "待機中",
+      "role": "キーパー（KP/SKP）",
+      "charName": "",
+      "partners_kp": [
+        {
+          "name": "いとめん"
+        }
+      ],
+      "partners_pl": [
+        {
+          "name": "ユリス"
+        },
+        {
+          "name": "tasuku"
+        }
+      ]
+    },
+    {
+      "id": 1796458035368,
+      "dates": [
+        "2027-01-24T00:00"
+      ],
+      "title": "出口なんてあげない21:00～",
+      "status": "プライベート",
+      "role": "",
+      "charName": "",
+      "partners_kp": [],
+      "partners_pl": []
+    },
+    {
       "id": 1794734576234,
       "dates": [
         "2027-01-25T00:00"
@@ -11269,33 +11306,36 @@
       ]
     },
     {
-      "id": 1772717517762,
+      "id": 1772717484506,
       "dates": [],
-      "title": "井藤チアキと云う女",
+      "title": "クオリフィル世界における独ガ論",
       "status": "調整中",
       "role": "プレイヤー（PL）",
       "charName": "",
       "partners_kp": [
         {
-          "name": "ねぎ"
+          "name": "Stella"
         }
       ],
       "partners_pl": [
         {
           "name": "いとめん"
+        },
+        {
+          "name": "ナス大臣"
         }
       ]
     },
     {
-      "id": 1772717424651,
+      "id": 1772717441103,
       "dates": [],
-      "title": "Reverse city 2",
+      "title": "笑う人間師",
       "status": "調整中",
       "role": "プレイヤー（PL）",
       "charName": "",
       "partners_kp": [
         {
-          "name": "ナス大臣"
+          "name": "てる"
         }
       ],
       "partners_pl": [
@@ -11323,55 +11363,40 @@
       ]
     },
     {
-      "id": 1772717441103,
+      "id": 1772717424651,
       "dates": [],
-      "title": "笑う人間師",
+      "title": "Reverse city 2",
       "status": "調整中",
       "role": "プレイヤー（PL）",
       "charName": "",
       "partners_kp": [
-        {
-          "name": "てる"
-        }
-      ],
-      "partners_pl": [
-        {
-          "name": "いとめん"
-        }
-      ]
-    },
-    {
-      "id": 1772717484506,
-      "dates": [],
-      "title": "クオリフィル世界における独ガ論",
-      "status": "調整中",
-      "role": "プレイヤー（PL）",
-      "charName": "",
-      "partners_kp": [
-        {
-          "name": "Stella"
-        }
-      ],
-      "partners_pl": [
-        {
-          "name": "いとめん"
-        },
         {
           "name": "ナス大臣"
         }
+      ],
+      "partners_pl": [
+        {
+          "name": "いとめん"
+        }
       ]
     },
     {
-      "id": 1796458035368,
-      "dates": [
-        "2027-01-24T00:00"
-      ],
-      "title": "出口なんてあげない21:00～",
-      "status": "プライベート",
-      "role": "",
+      "id": 1772717517762,
+      "dates": [],
+      "title": "井藤チアキと云う女",
+      "status": "調整中",
+      "role": "プレイヤー（PL）",
       "charName": "",
-      "partners_kp": [],
-      "partners_pl": []
+      "partners_kp": [
+        {
+          "name": "ねぎ"
+        }
+      ],
+      "partners_pl": [
+        {
+          "name": "いとめん"
+        }
+      ]
     }
   ],
   "scnLib": [
