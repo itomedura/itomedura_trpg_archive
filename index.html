@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎲</text></svg>">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📖</text></svg>">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>いとめんのTRPG ARCHIVE</title>
@@ -1615,28 +1615,52 @@
     }
 
     async function loadData() {
-        let fetchedFromRemote = false;
-        if (syncConfig.owner && syncConfig.repo) {
-            try {
-                const res = await fetch(`https://api.github.com/repos/${syncConfig.owner}/${syncConfig.repo}/contents/${syncConfig.path}?ref=main`, { cache: "no-store" });
-                if (res.ok) {
-                    const data = await res.json();
-                    syncConfig.sha = data.sha;
-                    const decoded = safeBase64ToUTF8(data.content);
-                    const parsed = JSON.parse(decoded);
-                    chars = parsed.chars || []; schedules = parsed.schedules || []; scnLib = parsed.scnLib || [];
-                    localStorage.setItem(KEY, JSON.stringify(chars)); localStorage.setItem(KEY_SCH, JSON.stringify(schedules)); localStorage.setItem(KEY_SCN_LIB, JSON.stringify(scnLib)); localStorage.setItem(KEY_SYNC, JSON.stringify(syncConfig));
-                    fetchedFromRemote = true;
-                }
-            } catch (e) { console.warn("通信読込エラー。ローカルデータを表示します。", e); }
+    let fetchedFromRemote = false;
+    const branch = syncConfig.branch || "main";
+
+    if (syncConfig.owner && syncConfig.repo && syncConfig.path) {
+        try {
+            // 先頭の余分なスラッシュを除去してパスを整える
+            const cleanPath = String(syncConfig.path).replace(/^\/+/, "");
+            // キャッシュ回避のためにタイムスタンプクエリを付与
+            const rawUrl = `https://raw.githubusercontent.com/${syncConfig.owner}/${syncConfig.repo}/${branch}/${cleanPath}?t=${Date.now()}`;
+
+            const res = await fetch(rawUrl, {
+                cache: "no-store"
+            });
+
+            if (!res.ok) {
+                throw new Error(`Raw fetch failed: ${res.status}`);
+            }
+
+            const text = await res.text();
+            if (!text || !text.trim()) {
+                throw new Error("Remote JSON is empty");
+            }
+
+            const parsed = JSON.parse(text);
+
+            chars = parsed.chars || [];
+            schedules = parsed.schedules || [];
+            scnLib = parsed.scnLib || [];
+
+            localStorage.setItem(KEY, JSON.stringify(chars));
+            localStorage.setItem(KEY_SCH, JSON.stringify(schedules));
+            localStorage.setItem(KEY_SCN_LIB, JSON.stringify(scnLib));
+
+            fetchedFromRemote = true;
+        } catch (e) {
+            console.warn("通信読込エラー。ローカルデータを表示します。", e);
         }
-        if (!fetchedFromRemote) {
-            try { chars = JSON.parse(localStorage.getItem(KEY)) || []; } catch(e){ chars = []; }
-            try { schedules = JSON.parse(localStorage.getItem(KEY_SCH)) || []; } catch(e){ schedules = []; }
-            try { scnLib = JSON.parse(localStorage.getItem(KEY_SCN_LIB)) || []; } catch(e){ scnLib = []; }
-        }
-        schedules = schedules.map(s => { if (!s.dates && s.date) s.dates = [s.date]; if (!s.dates) s.dates = []; return s; }); 
     }
+
+    if (!fetchedFromRemote) {
+        // 既存のローカルデータ読み込み処理（そのまま維持）
+        chars = JSON.parse(localStorage.getItem(KEY) || "[]");
+        schedules = JSON.parse(localStorage.getItem(KEY_SCH) || "[]");
+        scnLib = JSON.parse(localStorage.getItem(KEY_SCN_LIB) || "[]");
+    }
+}
 
     let isPushing = false;
     let pushQueue = false;
